@@ -9,8 +9,8 @@ cada cambio realizado sobre los datos.
 
 ## Integrantes
 
-- Sofia Benavente Brantes
-- Mixiu Perez Iriarte
+- Sofia Benavente Brantes.
+- Mixiu Perez Iriarte.
 
 ## Perfiles y permisos
 
